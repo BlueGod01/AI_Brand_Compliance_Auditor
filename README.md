@@ -6,7 +6,7 @@
 ## Overview
 The **Video Content Compliance Auditor QA Pipeline** (also known as Brand Guardian AI) is an intelligent, automated system designed to audit video content against compliance regulations (like FTC guidelines and YouTube Ad formats) and generate structured compliance reports. 
 
-### Why is this Project Important? & Business Problem Solved
+### What problem does this AI Pipeline solves-----
 Manually reviewing video content for compliance violations is slow, error-prone, and expensive. Missing a compliance issue (e.g., an absolute guarantee or a misleading claim) can result in severe brand damage, legal penalties, or platform takedowns. 
 
 This project solves this business problem by automating the audit process using Agentic AI. It automatically ingests video content, transcripts it, retrieves relevant regulatory rules, and applies reasoning to ensure every claim made in the video complies with the predefined guidelines. It acts as an automated, highly-scalable QA pipeline for brand compliance.
